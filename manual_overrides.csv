@@ -1,0 +1,13 @@
+﻿episode_id,decision,reason
+episode_000079.hdf5,retain,"Reviewed frames 217-221 and the trajectory plot. The visual jump at frame 219 corresponds to a fast but continuous robot movement with valid camera frames; no corruption, blackout or freeze found."
+episode_000080.hdf5,retain,"Reviewed frames 222-226. The position jump at frames 224-225 is a rapid but continuous motion, and the camera frames remain clear and consistent with the robot motion."
+episode_000147.hdf5,retain,"Reviewed frames 112-116. The rotation and visual jumps are explained by a fast continuous turn; camera frames are valid and show no occlusion or corruption."
+episode_000154.hdf5,retain,"Reviewed first and last frames plus trajectory. The unusual start and end heights form a valid continuous pick-and-place motion; images are clear and the episode is complete."
+episode_000207.hdf5,retain,"Reviewed first and last frames plus trajectory. The high end position is a plausible final pose reached by continuous motion; no image corruption or truncation found."
+episode_000208.hdf5,retain,"Reviewed first and last frames plus trajectory. The unusual end height corresponds to a valid continuous motion with clear camera frames; no evidence of a faulty recording."
+episode_000209.hdf5,retain,"Reviewed first and last frames plus trajectory. The start and end poses are different but physically plausible and connected by smooth motion; images are valid."
+episode_000212.hdf5,retain,"Reviewed first and last frames plus trajectory. The unusual endpoint is a valid resting pose after continuous motion; no freeze, corruption or missing segment found."
+episode_000220.hdf5,retain,"Reviewed first and last frames plus trajectory. The end pose is higher than typical but reached smoothly; camera frames are clear and the episode is complete."
+episode_000225.hdf5,retain,"Reviewed first and last frames plus trajectory. The unusual end height is a valid variation of the task motion; no image quality defect or discontinuity found."
+episode_000231.hdf5,retain,"Reviewed first and last frames plus trajectory. The start and end poses are plausible and connected by continuous motion; no evidence supporting exclusion."
+episode_000242.hdf5,retain,"Reviewed frames 353-357. The visual jump at frame 355 is a fast but continuous arm movement with valid camera frames; no corruption or occlusion found."
